@@ -62,3 +62,21 @@ Necessário configurar o DNS, optou-se pela utilização do BIND9 como servidor 
 * ff00::0 		ip6-mcastprefix
 * ff02::1 		ip6-allnodes
 * ff02::2 		ip6-allrouters
+
+# Instalação
+Instala-se o Apache com os módulos necessários
+
+root # apt-get install apache2
+root # a2enmod proxy  proxy_balancer proxy_connect proxy_html proxy_http
+
+Cria o arquivo que faz o redirecionamento
+root\# vim /etc/apache2/sites-enabled/(nome da configuracao).conf
+
+![00default.conf](http://i.imgur.com/avdviLf.png)
+
+* ProxyRequests – Em Off evita que usem seu servidor para relay de spammers.
+* ServerName – Endereço que vem na URL e que vai ser usado para proxy do endereço interno.
+* Balancer-Manager– gerenciamento de como será feito a carga,
+* ProxyPreserveHost – Em ON ele vai preservar o endereço do host que está fazendo o proxy e não daquele da diretiva ProxyPass.
+* ProxyPass – O endereço do site após URL (/ raiz do site), e depois em qual servidor e porta está o site
+
