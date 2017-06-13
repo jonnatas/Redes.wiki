@@ -20,5 +20,5 @@ O proxy reverso é a única interface que comunica o Servidor Web com os cliente
 Supondo que você tenha diversos web Servers rodando a mesma aplicação, ao instalar o Proxy reverso, este saberá distribuir as requisições para o web server que não esteja sendo utilizado. Este procedimento é conhecido como balanceamento de carga.
 
 
-![logoPrincipal](http://imgur.com/a/pQytX)
+![logoPrincipal](http://i.imgur.com/LF15mw1.png)
 Fonte: http://www.codeproject.com
