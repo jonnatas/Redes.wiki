@@ -42,23 +42,23 @@ Apache2 				Configuração dos servidores e do Proxy
 
 # A abordagem
 
-Implementou-se somente a funcionalidade de balanceamento de carga.
-192.168.133.XX			      Cliente
-192.168.133.200                       Servidor Proxy Reverso
-192.168.133.44                        Servidor WEB 1
-192.168.133.65                        Servidor WEB 2
+* Implementou-se somente a funcionalidade de balanceamento de carga.
+* 192.168.133.XX			      Cliente
+* 192.168.133.200                       Servidor Proxy Reverso
+* 192.168.133.44                        Servidor WEB 1
+* 192.168.133.65                        Servidor WEB 2
 
 Necessário configurar o DNS, optou-se pela utilização do BIND9 como servidor DNS, porém não conseguimos o resultado esperado, e configurou-se o DNS localmente no arquivo “/etc/hosts”
 
 # Configura-se o DNS para apontar para o Proxy
 \# /etc/hosts
 
-127.0.0.1		localhost
-127.0.1.1		jonnatas-pc
-192.168.133.200		test.com
-192.168.133.200		example.com
-::1     ip6-localhost 	ip6-loopback
-fe00::0 		ip6-localnet
-ff00::0 		ip6-mcastprefix
-ff02::1 		ip6-allnodes
-ff02::2 		ip6-allrouters
+* 127.0.0.1		localhost
+* 127.0.1.1		jonnatas-pc
+* 192.168.133.200		test.com
+* 192.168.133.200		example.com
+* ::1     ip6-localhost 	ip6-loopback
+* fe00::0 		ip6-localnet
+* ff00::0 		ip6-mcastprefix
+* ff02::1 		ip6-allnodes
+* ff02::2 		ip6-allrouters
