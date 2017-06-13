@@ -22,3 +22,17 @@ Supondo que você tenha diversos web Servers rodando a mesma aplicação, ao ins
 
 ![logoPrincipal](http://i.imgur.com/nDIFYbx.png)
 Fonte: http://www.codeproject.com
+
+# Alguns serviços utilizados no proxy reverso
+
+* Segurança: É a única interface externa da rede, escondendo os demais servidores;
+* Criptografía: Pode-se implementar a criptografía SSL no Proxy Reverso;
+* Balanceamento de carga: Distribui a carga de requisições para vários servidores;
+* Cache: Também pode realizar cache como um Proxy comum;
+* Compressão – Otimizar e comprimir o conteúdo tornando o acesso mais rápido;
+
+# Balanceamento de Carga
+
+Supondo que você tenha diversos web servers rodando a mesma aplicação, ao instalar o Proxy reverso, este saberá distribuir as requisições para o web server que não esteja sendo utilizado. Este procedimento é conhecido como balanceamento de carga.
+
+![fonte: https://imagens.canaltech.com.br/28890.44208-Balanceamento-de-Carga.png](https://imagens.canaltech.com.br/28890.44208-Balanceamento-de-Carga.png)
