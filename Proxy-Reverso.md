@@ -80,3 +80,19 @@ root\# vim /etc/apache2/sites-enabled/(nome da configuracao).conf
 * ProxyPreserveHost – Em ON ele vai preservar o endereço do host que está fazendo o proxy e não daquele da diretiva ProxyPass.
 * ProxyPass – O endereço do site após URL (/ raiz do site), e depois em qual servidor e porta está o site
 
+# Reinicia o apache2
+root \# service apache2 restart
+
+# Dificuldades
+* Implementar um DNS.
+* Muitos tutoriais diferentes para p Proxy reverso.
+* Documentação do Apache confusa.
+* Subestimar o problema de configuração.
+* Entender a real necessidade de utilizar um proxy reverso
+
+# Resultados
+Proxy reverso implementado com sucesso!
+
+# Conclusão
+Houve bastante dificuldade no início da implementação, uma vez que nenhum dos integrantes possui experiência com o apache, além de entender conceitualmente a necessidade de utilizar um proxy reverso. 
+O Proxy Reverso foi implementado com sucesso
