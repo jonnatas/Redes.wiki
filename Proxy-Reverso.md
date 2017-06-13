@@ -36,3 +36,20 @@ Fonte: http://www.codeproject.com
 Supondo que você tenha diversos web servers rodando a mesma aplicação, ao instalar o Proxy reverso, este saberá distribuir as requisições para o web server que não esteja sendo utilizado. Este procedimento é conhecido como balanceamento de carga.
 
 ![fonte: https://imagens.canaltech.com.br/28890.44208-Balanceamento-de-Carga.png](https://imagens.canaltech.com.br/28890.44208-Balanceamento-de-Carga.png)
+
+# Materiais utilizados
+Apache2 				Configuração dos servidores e do Proxy
+
+# A abordagem
+
+Implementou-se somente a funcionalidade de balanceamento de carga.
+192.168.133.XX			      Cliente
+192.168.133.200                       Servidor Proxy Reverso
+192.168.133.44                        Servidor WEB 1
+192.168.133.65                        Servidor WEB 2
+
+Necessário configurar o DNS, optou-se pela utilização do BIND9 como servidor DNS, porém não conseguimos o resultado esperado, e configurou-se o DNS localmente no arquivo “/etc/hosts”
+
+# Configura-se o DNS para apontar para o Proxy
+\# /etc/hosts
+
